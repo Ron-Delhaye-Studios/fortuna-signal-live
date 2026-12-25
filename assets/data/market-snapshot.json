@@ -1,286 +1,286 @@
 {
-  "fetched_at": "2026-12-24T19:29:17.759507+00:00",
+  "fetched_at": "2026-12-25T19:16:14.226328+00:00",
   "missing_ids": [],
   "prices": {
     "aethir": {
-      "last_updated_at": 1798140474,
-      "usd": 0.00272898,
-      "usd_24h_change": 3.5963447658366796
+      "last_updated_at": 1798226101,
+      "usd": 0.00271023,
+      "usd_24h_change": -0.9416332527375199
     },
     "algorand": {
-      "last_updated_at": 1798140474,
-      "usd": 0.110803,
-      "usd_24h_change": 2.946520159393555
+      "last_updated_at": 1798226101,
+      "usd": 0.106138,
+      "usd_24h_change": -4.499761302253202
     },
     "band-protocol": {
-      "last_updated_at": 1798140469,
-      "usd": 0.130297,
-      "usd_24h_change": 1.857752630164823
+      "last_updated_at": 1798226101,
+      "usd": 0.134231,
+      "usd_24h_change": 3.3617630782101773
     },
     "bitcoin": {
-      "last_updated_at": 1798140474,
-      "usd": 48435.0,
-      "usd_24h_change": 3.0119951204681144
+      "last_updated_at": 1798226086,
+      "usd": 49349.0,
+      "usd_24h_change": 1.9439539486222013
     },
     "bonk": {
-      "last_updated_at": 1798140482,
-      "usd": 1.94e-06,
-      "usd_24h_change": 0.6529343756063809
+      "last_updated_at": 1798226101,
+      "usd": 1.97e-06,
+      "usd_24h_change": 1.4686843746333684
     },
     "cardano": {
-      "last_updated_at": 1798140474,
-      "usd": 0.129265,
-      "usd_24h_change": 2.2945965662034538
+      "last_updated_at": 1798226086,
+      "usd": 0.129283,
+      "usd_24h_change": -0.08506903818038979
     },
     "cartesi": {
-      "last_updated_at": 1798140482,
-      "usd": 0.01653441,
-      "usd_24h_change": -1.5496114709272626
+      "last_updated_at": 1798226096,
+      "usd": 0.01665718,
+      "usd_24h_change": 0.9498183135725237
     },
     "celestia": {
-      "last_updated_at": 1798140544,
-      "usd": 0.238499,
-      "usd_24h_change": 0.8532481620504372
+      "last_updated_at": 1798226155,
+      "usd": 0.245511,
+      "usd_24h_change": 2.903708874511591
     },
     "chainlink": {
-      "last_updated_at": 1798140474,
-      "usd": 7.8,
-      "usd_24h_change": 1.6026861870247753
+      "last_updated_at": 1798226086,
+      "usd": 7.82,
+      "usd_24h_change": 0.27226633440563824
     },
     "cosmos": {
-      "last_updated_at": 1798140482,
-      "usd": 0.945594,
-      "usd_24h_change": -0.4323788109289731
+      "last_updated_at": 1798226096,
+      "usd": 0.95542,
+      "usd_24h_change": 0.9305004346767484
     },
     "crypto-com-chain": {
-      "last_updated_at": 1798140469,
-      "usd": 0.03264702,
-      "usd_24h_change": 1.3731410369079282
+      "last_updated_at": 1798226077,
+      "usd": 0.03285947,
+      "usd_24h_change": 0.5915214926130336
     },
     "dai": {
-      "last_updated_at": 1798140482,
+      "last_updated_at": 1798226096,
       "usd": 1.0,
-      "usd_24h_change": -0.006316683949615502
+      "usd_24h_change": 0.0012306758780833542
     },
     "decentraland": {
-      "last_updated_at": 1798140474,
-      "usd": 0.04692694,
-      "usd_24h_change": 1.062605498079301
+      "last_updated_at": 1798226086,
+      "usd": 0.04718618,
+      "usd_24h_change": 0.6359867273825929
     },
     "dogecoin": {
-      "last_updated_at": 1798140482,
-      "usd": 0.04943018,
-      "usd_24h_change": 0.7793095906271775
+      "last_updated_at": 1798226096,
+      "usd": 0.04983127,
+      "usd_24h_change": 0.6729173650210762
     },
     "ethena": {
-      "last_updated_at": 1798140469,
-      "usd": 0.128614,
-      "usd_24h_change": 0.9151348020314235
+      "last_updated_at": 1798226086,
+      "usd": 0.127596,
+      "usd_24h_change": -0.26558713673683776
     },
     "ethereum": {
-      "last_updated_at": 1798140482,
-      "usd": 1537.16,
-      "usd_24h_change": 1.6172553915003673
+      "last_updated_at": 1798226096,
+      "usd": 1572.06,
+      "usd_24h_change": 2.272290002991447
     },
     "flare-networks": {
-      "last_updated_at": 1798140482,
-      "usd": 0.00393106,
-      "usd_24h_change": -0.3363719918796208
+      "last_updated_at": 1798226086,
+      "usd": 0.00401462,
+      "usd_24h_change": 1.8164432302104345
     },
     "floki": {
-      "last_updated_at": 1798140474,
-      "usd": 1.526e-05,
-      "usd_24h_change": 0.3116473251324734
+      "last_updated_at": 1798226077,
+      "usd": 1.553e-05,
+      "usd_24h_change": 1.6631716978060138
     },
     "gnosis": {
-      "last_updated_at": 1798140482,
-      "usd": 68.34,
-      "usd_24h_change": -0.28336830273564767
+      "last_updated_at": 1798226086,
+      "usd": 68.63,
+      "usd_24h_change": 0.4158151918120663
     },
     "hedera-hashgraph": {
-      "last_updated_at": 1798140474,
-      "usd": 0.04697207,
-      "usd_24h_change": 3.9839686363169786
+      "last_updated_at": 1798226096,
+      "usd": 0.04706004,
+      "usd_24h_change": 0.11290973123216665
     },
     "hyperliquid": {
-      "last_updated_at": 1798140482,
-      "usd": 68.73,
-      "usd_24h_change": 0.26126675694186957
+      "last_updated_at": 1798226096,
+      "usd": 69.21,
+      "usd_24h_change": 1.1494304256254506
     },
     "internet-computer": {
-      "last_updated_at": 1798140474,
-      "usd": 1.44,
-      "usd_24h_change": 0.6615547600733742
+      "last_updated_at": 1798226086,
+      "usd": 1.45,
+      "usd_24h_change": 0.8135325668098616
     },
     "iotex": {
-      "last_updated_at": 1798140482,
-      "usd": 0.00272259,
-      "usd_24h_change": 3.8677423112979343
+      "last_updated_at": 1798226101,
+      "usd": 0.00278848,
+      "usd_24h_change": 2.5781738512394567
     },
     "jito-governance-token": {
-      "last_updated_at": 1798140482,
-      "usd": 0.160312,
-      "usd_24h_change": 2.374529230978207
+      "last_updated_at": 1798226077,
+      "usd": 0.169486,
+      "usd_24h_change": 5.405034195835102
     },
     "jito-staked-sol": {
-      "last_updated_at": 1798140482,
-      "usd": 78.9,
-      "usd_24h_change": 1.1783693316168982
+      "last_updated_at": 1798226101,
+      "usd": 80.15,
+      "usd_24h_change": 1.655579128801865
     },
     "litecoin": {
-      "last_updated_at": 1798140482,
-      "usd": 41.81,
-      "usd_24h_change": -1.6540483439885667
+      "last_updated_at": 1798226096,
+      "usd": 41.91,
+      "usd_24h_change": -0.48009878077310264
     },
     "livepeer": {
-      "last_updated_at": 1798140482,
-      "usd": 0.711748,
-      "usd_24h_change": 0.552978119716047
+      "last_updated_at": 1798226101,
+      "usd": 0.712364,
+      "usd_24h_change": -0.42348027748290457
     },
     "magic": {
-      "last_updated_at": 1798140474,
-      "usd": 0.073425,
-      "usd_24h_change": -1.3364349694531221
+      "last_updated_at": 1798226101,
+      "usd": 0.079478,
+      "usd_24h_change": 8.769057985027564
     },
     "mina-protocol": {
-      "last_updated_at": 1798140482,
-      "usd": 0.03700157,
-      "usd_24h_change": 1.6334178738519296
+      "last_updated_at": 1798226096,
+      "usd": 0.03684302,
+      "usd_24h_change": -0.3675417144419079
     },
     "mog-coin": {
-      "last_updated_at": 1798140474,
-      "usd": 5.3342e-08,
-      "usd_24h_change": 3.627006785035757
+      "last_updated_at": 1798226086,
+      "usd": 5.3728e-08,
+      "usd_24h_change": 0.9225319469485744
     },
     "near": {
-      "last_updated_at": 1798140469,
-      "usd": 2.18,
-      "usd_24h_change": -0.49127263414653854
+      "last_updated_at": 1798226096,
+      "usd": 2.22,
+      "usd_24h_change": 1.541667804636453
     },
     "official-trump": {
-      "last_updated_at": 1798140544,
-      "usd": 0.753122,
-      "usd_24h_change": -0.866100408162838
+      "last_updated_at": 1798226155,
+      "usd": 0.765845,
+      "usd_24h_change": 1.258867699314227
     },
     "ondo-finance": {
-      "last_updated_at": 1798140474,
-      "usd": 0.161689,
-      "usd_24h_change": 0.2534982816377805
+      "last_updated_at": 1798226077,
+      "usd": 0.156371,
+      "usd_24h_change": -3.53454427562138
     },
     "optimism": {
-      "last_updated_at": 1798140474,
-      "usd": 0.064588,
-      "usd_24h_change": 1.4370376716755209
+      "last_updated_at": 1798226096,
+      "usd": 0.06465,
+      "usd_24h_change": -0.01731810267500971
     },
     "orca": {
-      "last_updated_at": 1798140482,
-      "usd": 0.961981,
-      "usd_24h_change": 0.8837814975972672
+      "last_updated_at": 1798226096,
+      "usd": 0.976692,
+      "usd_24h_change": 1.7073353743654502
     },
     "origin-protocol": {
-      "last_updated_at": 1798140482,
-      "usd": 0.01658801,
-      "usd_24h_change": -1.318099401979683
+      "last_updated_at": 1798226101,
+      "usd": 0.01672434,
+      "usd_24h_change": 1.035229818649693
     },
     "pax-gold": {
-      "last_updated_at": 1798140482,
-      "usd": 3611.48,
-      "usd_24h_change": 0.807408374923259
+      "last_updated_at": 1798226086,
+      "usd": 3614.97,
+      "usd_24h_change": 0.10257371256104798
     },
     "polygon-ecosystem-token": {
-      "last_updated_at": 1798140474,
-      "usd": 0.055928,
-      "usd_24h_change": -0.4501282040797772
+      "last_updated_at": 1798226086,
+      "usd": 0.056848,
+      "usd_24h_change": 1.7321785585438196
     },
     "pump-fun": {
-      "last_updated_at": 1798140482,
-      "usd": 0.00299197,
-      "usd_24h_change": 12.745435642538872
+      "last_updated_at": 1798226086,
+      "usd": 0.00309494,
+      "usd_24h_change": 3.6202222942767195
     },
     "render-token": {
-      "last_updated_at": 1798140474,
-      "usd": 1.042,
-      "usd_24h_change": 1.8010322243204633
+      "last_updated_at": 1798226096,
+      "usd": 1.044,
+      "usd_24h_change": 0.16930387498368288
     },
     "ripple": {
-      "last_updated_at": 1798140529,
-      "usd": 0.797579,
-      "usd_24h_change": 3.513370220321744
+      "last_updated_at": 1798226155,
+      "usd": 0.814009,
+      "usd_24h_change": 1.868752122097112
     },
     "sei-network": {
-      "last_updated_at": 1798140482,
-      "usd": 0.03014616,
-      "usd_24h_change": -0.20853413868098541
+      "last_updated_at": 1798226101,
+      "usd": 0.03063935,
+      "usd_24h_change": 1.4759840790213676
     },
     "shiba-inu": {
-      "last_updated_at": 1798140544,
-      "usd": 3.18e-06,
-      "usd_24h_change": 0.8026370050948041
+      "last_updated_at": 1798226143,
+      "usd": 3.19e-06,
+      "usd_24h_change": 0.2858948530998879
     },
     "skale": {
-      "last_updated_at": 1798140554,
-      "usd": 0.00235531,
-      "usd_24h_change": 0.9325908810338217
+      "last_updated_at": 1798226172,
+      "usd": 0.00236428,
+      "usd_24h_change": 0.2752413476253474
     },
     "sky": {
-      "last_updated_at": 1798140529,
-      "usd": 0.04271165,
-      "usd_24h_change": -2.613676300117054
+      "last_updated_at": 1798226155,
+      "usd": 0.04346377,
+      "usd_24h_change": 1.4347969497807467
     },
     "solana": {
-      "last_updated_at": 1798140544,
-      "usd": 59.9,
-      "usd_24h_change": 1.0571089509644371
+      "last_updated_at": 1798226166,
+      "usd": 60.88,
+      "usd_24h_change": 1.6427104411581719
     },
     "spell-token": {
-      "last_updated_at": 1798140554,
-      "usd": 4.996e-05,
-      "usd_24h_change": 1.0357532084093835
+      "last_updated_at": 1798226172,
+      "usd": 5.002e-05,
+      "usd_24h_change": 0.24442253927875918
     },
     "staked-ether": {
-      "last_updated_at": 1798140544,
-      "usd": 1536.26,
-      "usd_24h_change": 1.5924243090454302
+      "last_updated_at": 1798226143,
+      "usd": 1571.51,
+      "usd_24h_change": 2.334896712775297
     },
     "stellar": {
-      "last_updated_at": 1798140544,
-      "usd": 0.117498,
-      "usd_24h_change": 2.6527098746284503
+      "last_updated_at": 1798226166,
+      "usd": 0.117659,
+      "usd_24h_change": -0.03096645247336831
     },
     "sui": {
-      "last_updated_at": 1798140529,
-      "usd": 0.571781,
-      "usd_24h_change": 0.4467237697379778
+      "last_updated_at": 1798226143,
+      "usd": 0.58139,
+      "usd_24h_change": 1.6030109922638154
     },
     "tether": {
-      "last_updated_at": 1798140544,
-      "usd": 0.99947,
-      "usd_24h_change": 0.031225401291627576
+      "last_updated_at": 1798226166,
+      "usd": 0.999477,
+      "usd_24h_change": 0.012491108276286642
     },
     "tether-gold": {
-      "last_updated_at": 1798140544,
-      "usd": 3619.71,
-      "usd_24h_change": 0.8530175812300003
+      "last_updated_at": 1798226155,
+      "usd": 3622.96,
+      "usd_24h_change": 0.10933983296528048
     },
     "tezos": {
-      "last_updated_at": 1798140529,
-      "usd": 0.192347,
-      "usd_24h_change": 4.811428715735044
+      "last_updated_at": 1798226166,
+      "usd": 0.19518,
+      "usd_24h_change": 1.8951612293085198
     },
     "the-graph": {
-      "last_updated_at": 1798140482,
-      "usd": 0.01408284,
-      "usd_24h_change": 2.9158068779586293
+      "last_updated_at": 1798226077,
+      "usd": 0.01390044,
+      "usd_24h_change": -1.1735057967515057
     },
     "toshi": {
-      "last_updated_at": 1798140554,
-      "usd": 6.944e-05,
-      "usd_24h_change": 10.263963942114556
+      "last_updated_at": 1798226172,
+      "usd": 6.891e-05,
+      "usd_24h_change": -0.9146839806308392
     },
     "usd-coin": {
-      "last_updated_at": 1798140544,
-      "usd": 0.999697,
-      "usd_24h_change": 0.009235264815169206
+      "last_updated_at": 1798226166,
+      "usd": 0.999759,
+      "usd_24h_change": 0.01575131273200712
     },
     "worldcoin": {
       "last_updated_at": 1754615460,
@@ -288,34 +288,34 @@
       "usd_24h_change": null
     },
     "wormhole": {
-      "last_updated_at": 1798140529,
-      "usd": 0.00629349,
-      "usd_24h_change": 2.5940934182023803
+      "last_updated_at": 1798226143,
+      "usd": 0.0063032,
+      "usd_24h_change": -0.3409190551049902
     },
     "wrapped-bitcoin": {
-      "last_updated_at": 1798140544,
-      "usd": 48446.0,
-      "usd_24h_change": 3.074170340053329
+      "last_updated_at": 1798226143,
+      "usd": 49400.0,
+      "usd_24h_change": 2.0767717108188952
     },
     "zcash": {
-      "last_updated_at": 1798140529,
-      "usd": 755.41,
-      "usd_24h_change": 5.714316115478928
+      "last_updated_at": 1798226155,
+      "usd": 801.23,
+      "usd_24h_change": 5.935828607232087
     },
     "zeta": {
-      "last_updated_at": 1798093381,
-      "usd": 0.00023162,
-      "usd_24h_change": -37.94051956703867
+      "last_updated_at": 1798208714,
+      "usd": 0.00038016,
+      "usd_24h_change": null
     },
     "zksync": {
-      "last_updated_at": 1798140529,
-      "usd": 0.0062122,
-      "usd_24h_change": 1.1038451659574546
+      "last_updated_at": 1798226166,
+      "usd": 0.00610965,
+      "usd_24h_change": -1.688482989084485
     },
     "zora": {
-      "last_updated_at": 1798140529,
-      "usd": 0.00373366,
-      "usd_24h_change": 3.6878143541766466
+      "last_updated_at": 1798226172,
+      "usd": 0.00373147,
+      "usd_24h_change": -0.2060878521828625
     }
   },
   "source": "coingecko-public-api",
